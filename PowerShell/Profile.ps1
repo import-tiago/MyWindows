@@ -2,7 +2,7 @@ function prompt {
     $previousExitCode = $global:LASTEXITCODE
 
     $userName = $env:USERNAME.ToLower()
-    $computerName = $env:COMPUTERNAME
+    $computerName = $env:COMPUTERNAME.ToLower()
     $location = $ExecutionContext.SessionState.Path.CurrentLocation
     $currentPath = $location.Path
     $homePath = $HOME.TrimEnd('\')
